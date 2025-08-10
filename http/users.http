@@ -1,0 +1,27 @@
+### REQUEST_GET_USERS
+
+GET http://localhost:55667/api/v1/users HTTP/1.1
+
+
+### REQUEST_POST_USERS
+
+POST http://localhost:55667/api/v1/users HTTP/1.1
+Accept: application/json
+Content-Type: application/json
+
+{
+  "email": "john.doe@testmail.com",
+  "fullname": "Johny Doe"
+}
+
+
+### REQUEST_PUT_USER
+
+PUT http://localhost:55667/api/v1/users/1 HTTP/1.1
+Accept: application/json
+Content-Type: application/json
+
+{
+  "email": "john.doe@testmail.com",
+  "fullname": "Johny Doe2"
+}

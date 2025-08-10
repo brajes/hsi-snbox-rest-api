@@ -1,0 +1,30 @@
+### REQUEST_GET_EMPLOYEES
+
+GET http://localhost:55667/api/v1/employees HTTP/1.1
+
+
+### REQUEST_POST_EMPLOYEES
+
+POST http://localhost:55667/api/v1/employees HTTP/1.1
+Accept: application/json
+Content-Type: application/json
+
+{
+  "first_name": "Johny Doe",
+  "job_description": "Engineer",
+  "sign_date": "2023-12-01T00:00:00Z",
+  "user_id": 1
+}
+
+
+### REQUEST_PUT_EMPLOYEE
+
+PUT http://localhost:55667/api/v1/employees/1 HTTP/1.1
+Accept: application/json
+Content-Type: application/json
+
+{
+  "first_name": "Johny Doe",
+  "job_description": "QA Engineer",
+  "user_id": 1
+}
